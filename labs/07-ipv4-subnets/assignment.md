@@ -1,4 +1,4 @@
-# Lab 06 — IPv4, máscara e sub-redes
+# Lab 07 — IPv4, máscara e sub-redes
 
 ## Pergunta do laboratório
 

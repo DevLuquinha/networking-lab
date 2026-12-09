@@ -8,3 +8,7 @@
 - Não há novo relato de conclusão da segunda matriz, das filiais ou do ISP desta tentativa.
 
 O enunciado, o roteiro e o modelo de evidências originais foram mantidos como histórico. As expressões “ainda não iniciado” desses materiais descrevem sua preparação anterior; o estado atual é **em estudo, tentativa parcial**, conforme este relato e o [progresso](../../docs/progress.md).
+
+## Continuidade
+
+O [Lab 05 — ISP e redes empresariais](../05-isp-business-network/assignment.md) reúne outro projeto, com empresas imobiliárias e um plano de endereçamento próprio. Os resultados da TransFeijó pertencem a este Lab 04. Preserve o arquivo existente ao reproduzir outros laboratórios.

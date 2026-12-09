@@ -1,4 +1,4 @@
-# Lab 05 — Ethernet, switch e ARP
+# Lab 06 — Ethernet, switch e ARP
 
 ## Pergunta do laboratório
 
